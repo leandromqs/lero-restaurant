@@ -1,0 +1,61 @@
+body {
+  font-family: Roboto, sans-serif;
+}
+.navbar {
+  background-color: rgb(163, 74, 74);
+}
+
+.nav .nav-link.active {
+  background-color: rgb(255, 239, 239);
+  color: rgb(163, 74, 74);
+}
+
+.nav .nav-link,
+.navbar-brand,
+.navbar-brand:hover {
+  color: rgb(255, 239, 239);
+}
+
+.navbar-toggler {
+  background-color: rgb(255, 239, 239);
+}
+
+.section-title {
+  font-family: Pacifico, cursive;
+}
+
+.text-decoration {
+  color: rgb(163, 74, 74);
+}
+
+#sobre,
+#cardapio {
+  background-color: rgb(255, 239, 239);
+}
+.nav-cardapio .nav-link {
+  color: rgb(163, 74, 74);
+}
+
+.nav-cardapio .nav-link.active,
+#fale-conosco button {
+  color: rgb(255, 239, 239);
+  background-color: rgb(163, 74, 74);
+}
+
+.social-icons {
+  list-style: none;
+}
+
+.social-icons li {
+  display: inline;
+}
+
+.social-icons li a {
+  text-decoration: none;
+}
+
+@media (max-width: 767px) {
+  .carousel img {
+    height: 250px;
+  }
+}
